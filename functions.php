@@ -15,3 +15,15 @@ function getWorkshops(): array
         ['code' => 'BKL03', 'title' => 'Bootstrap Responsif', 'hours' => 5, 'fee' => 50.00],
     ];
 }
+
+// Fungsi untuk mengira jumlah yuran
+function totalFee(array $workshops): float
+{
+    $total = 0;
+
+    foreach ($workshops as $workshop) {
+        $total += $workshop['fee'];
+    }
+
+    return $total;
+}
